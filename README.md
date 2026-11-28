@@ -1,7 +1,3 @@
-</head>
-<body>
-    <h1>Word Ladder</h1>
-    <p>A word ladder game that uses breadth-first search (BFS) algorithms to validate and find the shortest path through word ladders. Tracks paths using a list of lists to ensure efficient pathfinding and provides data analytics for game performance and potential ladders.</p>
+# Word Ladder
 
-</body>
-
+A word ladder game in Python. It uses breadth-first search to check ladders and find the shortest path between two words, tracking paths as a list of lists. It also reports some stats on game performance and possible ladders.
